@@ -9,7 +9,7 @@ interface ProductCardProps {
     handleProductClick: (productId: number) => void;
 }
 
-const ProductCard = ({ id, imageURL, title, offerPrice, actualPrice, handleProductClick }: ProductCardProps) => {
+const ProductCard = ({ id, imageURL, title, offerPrice, actualPrice}: ProductCardProps) => {
     const findDiscountValue = () => {
         const discountAmount = (offerPrice / 100) * actualPrice
         const discountPrice = actualPrice - discountAmount

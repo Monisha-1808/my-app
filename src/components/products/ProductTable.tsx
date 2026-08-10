@@ -15,7 +15,7 @@ const ProductTable = () => {
     useEffect(() => {
         getProducts()
     }, [])
-    const deleteProd = async(id)=>{
+    const deleteProd = async(id:any)=>{
         const res= await fetch("http://localhost:3001/products/"+ id,{
             method:"DELETE",
         }).then (res =>{
@@ -50,7 +50,7 @@ const ProductTable = () => {
                 </thead>
                 <tbody>
                     {
-                        ProductList.map((prod) => (
+                        ProductList.map((prod:any) => (
                             <tr key ={prod.id}>
                                 <td className="border p-2.5">{prod.name}</td>
                                 <td className="border p-2.5">{prod.description}</td>

@@ -1,5 +1,5 @@
 import { useState } from 'react'
-import { BrowserRouter, Routes, Route } from 'react-router-dom'
+import { HashRouter, Routes, Route } from 'react-router-dom'
 import { Provider } from 'react-redux'
 import store from './store'
 
@@ -23,7 +23,7 @@ function AppRouter() {
 
     return (
         <Provider store={store}>
-            <BrowserRouter>
+            <HashRouter>
                 <Routes>
                     {
                         login ? (
@@ -55,7 +55,7 @@ function AppRouter() {
                         )
                     }
                 </Routes>
-            </BrowserRouter>
+            </HashRouter>
         </Provider>
     )
 }
