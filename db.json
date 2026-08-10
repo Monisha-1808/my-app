@@ -1,0 +1,127 @@
+{
+  "products": [
+    {
+      "discountPrice": 45000,
+      "name": "Laptop",
+      "description": "lap",
+      "actualPrice": "50000",
+      "discountPer": "10",
+      "color": "#4d3838",
+      "size": "45",
+      "rating": "4",
+      "id": "xXyAL-GzHCc"
+    },
+    {
+      "discountPrice": 9200,
+      "name": "Mobile",
+      "description": "mob",
+      "actualPrice": "10000",
+      "discountPer": "8",
+      "color": "#2e0f9f",
+      "size": "6",
+      "rating": "7",
+      "id": "3c9ALXWyvKU"
+    },
+    {
+      "discountPrice": 30800,
+      "name": "Tablet",
+      "description": "tab",
+      "actualPrice": "35000",
+      "discountPer": "12",
+      "color": "#9b277c",
+      "size": "9",
+      "rating": "8",
+      "id": "BXoeMadHC5E"
+    },
+    {
+      "discountPrice": 4750,
+      "name": "Turf -player UI",
+      "description": "turf",
+      "actualPrice": "5000",
+      "discountPer": "5",
+      "size": "75",
+      "rating": "9",
+      "id": "HFeM2v-bEBE",
+      "color": "#998097"
+    },
+    {
+      "discountPrice": 51520,
+      "name": "Television",
+      "description": "tv",
+      "actualPrice": 56000,
+      "discountPer": 8,
+      "color": "#4a7860",
+      "size": 56,
+      "rating": 8.5,
+      "id": "0F7STxjGCw8"
+    }
+  ],
+  "orders": [
+    {
+      "productId": "HFeM2v-bEBE",
+      "userId": "j_oaZ9KsQDw",
+      "quantity": 2,
+      "status": "pending",
+      "id": "i6fZkUnHbnA"
+    },
+    {
+      "productId": "HFeM2v-bEBE",
+      "userId": "y16HTsRIKMo",
+      "quantity": 3,
+      "status": "pending",
+      "id": "YHW1vX8E6_c"
+    },
+    {
+      "productId": "0F7STxjGCw8",
+      "userId": "9b948OQCiDc",
+      "quantity": 1,
+      "status": "completed",
+      "id": "1DfD_QC_FVg"
+    }
+  ],
+  "users": [
+    {
+      "name": "Monisha",
+      "email": "monishab276@gmail.com",
+      "phone": "7200703455",
+      "role": "Customer",
+      "id": "j_oaZ9KsQDw"
+    },
+    {
+      "name": "Usain",
+      "email": "usain@gmail.com",
+      "phone": "9025047684",
+      "role": "Customer",
+      "id": "y16HTsRIKMo"
+    },
+    {
+      "name": "Abi",
+      "email": "abi@gmail.com",
+      "phone": "9873465728",
+      "role": "Seller",
+      "id": "lQXhOmdq6rg"
+    },
+    {
+      "name": "Vaishu",
+      "email": "vaishu@gmail.com",
+      "phone": "7402876835",
+      "role": "Seller",
+      "id": "P3UxnUtXGlE"
+    },
+    {
+      "name": "Pranav",
+      "email": "pranav@gmail.com",
+      "phone": "7402153455",
+      "role": "Dealer",
+      "id": "53u30D5kVUI"
+    },
+    {
+      "name": "Yazhini",
+      "email": "yazhu@gmail.com",
+      "phone": "6842313760",
+      "role": "DeliveryPartner",
+      "id": "9b948OQCiDc"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
